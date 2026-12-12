@@ -5,7 +5,13 @@
   <img src="https://img.shields.io/badge/ACADEMIC-PRESERVATION-6C63FF?style=for-the-badge" alt="Academic Preservation" />
   <img src="https://img.shields.io/badge/STATUS-ACTIVE_ARCHIVE-238636?style=for-the-badge" alt="Active Archive" />
 </p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Version_Control-F05032?style=flat-square&logo=git&logoColor=white" alt="VersionControl" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Cloudflare-f48120?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+</p>
 <p align="center">
   <strong>Preserving knowledge. Documenting progress. Building the future.</strong>
 </p>
@@ -24,62 +30,34 @@ More than just a collection of repositories, this organisation represents a docu
 
 The goal is to create a structured, accessible, and lasting record of academic development.
 
-### 🎯 Our Objectives
+### 🎯 Archive Objectives
 
-| Objective | Description |
+> **Preserve the work. Document the learning. Share it responsibly.**
+
+| Objective | Commitment |
 |:--|:--|
-| 📚 **Preservation** | Retain completed coursework, assessments, and supporting materials. |
-| 🧩 **Organisation** | Maintain structured repositories with consistent documentation. |
-| 💻 **Development** | Showcase practical software, web, and technical projects. |
-| 📖 **Documentation** | Record project requirements, technical decisions, and learning outcomes. |
-| 🌐 **Accessibility** | Make appropriate academic resources available for future reference. |
+| 📚 **Preserve** | Keep coursework and project materials with their academic context. |
+| 🗂️ **Organise** | Group repositories by course and academic period. |
+| 💻 **Showcase** | Present practical projects and technical development. |
+| 📝 **Document** | Record requirements, decisions, outcomes, and reflections. |
+| 🔐 **Share responsibly** | Respect academic integrity, privacy, copyright, and ownership. |
 
 ---
 
-## 📁 Repository Collection
+## 🎓 Academic Coursework
 
-Repositories are organised by course, academic period, or project.
-
-### 🎓 Academic Coursework
-
-| Repository | Academic Period | Description |
-|:--|:--|:--|
-| [IT4001 – IT Fundamentals](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | Q1 2025 | Introduction to information technology, computer systems, operating systems, hardware, software, and fundamental IT concepts. |
-| [IT4002 – Information Management](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | Q1 2025 | Information management concepts, data organisation, database fundamentals, information systems, and managing digital information. |
-| [IT4003 – Web Design](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | Q4 2024 | Website planning and development, HTML, CSS, JavaScript, user experience, accessibility, and responsive web design. |
-| [IT4004 – Software Development](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | Q4 2024 | Software development principles, programming fundamentals, application design, problem-solving, and development practices. |
-| [IT5015 – Information Systems](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | Q4 2025 | Information systems concepts, business processes, digital technologies, systems analysis, and the role of information in organisations. |
-| [IT5017 – Web Concepts](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | Q4 2025 | Core web technologies, internet fundamentals, web architecture, website functionality, and modern web concepts. |
-| [IT7510 – Technical Support Fundamentals](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | Q3 2025 | IT support practices, troubleshooting methodologies, hardware and software support, operating systems, and technical problem-solving. |
-| [IT7522 – Software Development Fundamentals](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | Q3 2025 | Programming fundamentals, software development principles, algorithms, application logic, and structured problem-solving. |
-| [BACT7504 – Introduction to AI](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | S1 2026 | Introduction to artificial intelligence, intelligent systems, machine learning concepts, AI applications, and the opportunities and limitations of AI. |
-| [BACT7505 – Networking & Cyber Security](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | S1 2026 | Computer networking fundamentals, network infrastructure, communication protocols, cyber security principles, and digital threat awareness. |
-| [BACT7507 – Project](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | S1 2026 | Applied project work involving planning, development, implementation, documentation, and demonstrating practical technical skills. |
-| [TS7501 – Finding My Way](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | S1 2026 | Personal development, academic transition, self-management, learning strategies, and developing confidence as a student. |
-| [BACT7601 – Programming II](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | S2 2026 | Further programming development, object-oriented concepts, structured problem-solving, application development, and programming techniques. |
-| [BACT7602 – Cloud Computing](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | S2 2026 | Cloud computing concepts, service and deployment models, cloud architecture, scalability, security, governance, and cloud infrastructure. |
-| [BACT7603 – Data Structures](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | S2 2026 | Data structures, algorithms, computational problem-solving, data organisation, searching, sorting, and algorithmic efficiency. |
-| [TS7601 – Developing My Skills and Attributes](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) | S2 2026 | Professional and personal development, transferable skills, reflective practice, communication, and building capabilities for future employment. |
-
-
-<details>
-<summary><strong>📦 What's preserved in each repository?</strong></summary>
+### 📦 What's preserved in each repository?
 
 Depending on the course and assessment, repositories may contain:
 
 - Original assessment briefs and instructions.
 - Assessment criteria and grading rubrics.
-- Project plans, specifications, and wireframes.
 - Source code and project assets.
 - Technical documentation and implementation notes.
 - Reflective journals and presentations.
 - Supporting evidence and academic records.
 
-</details>
-
----
-
-## 🏛️ Archive Principles
+### 🏛️ Archive Principles
 
 - **Academic integrity** — Preserve original coursework and identify subsequent modifications.
 - **Historical context** — Retain relevant course details, assessment requirements, and academic periods.
@@ -87,6 +65,32 @@ Depending on the course and assessment, repositories may contain:
 - **Responsible preservation** — Respect copyright, licensing, privacy, and third-party ownership.
 - **Long-term accessibility** — Maintain readable documentation and organised repository structures.
 
+<details>
+<summary><strong>🎓 Browse coursework</strong> · 20 courses · 2024–2027</summary>
+
+| 📅 Period | 📘 Course | 🔗 Repo |
+|:--|:--|:--|
+| 2024 · Q4 | 🎨 **IT4003 – Web Design** | [Open course →](https://github.com/Whitecliffe-Archive/IT4003-Web_Design-Q4_2024) |
+| 2024 · Q4 | 🧩 **IT4004 – Software Development** | [Open course →](https://github.com/Whitecliffe-Archive/IT4004-Software_Development-Q4_2024) |
+| 2025 · Q1 | 💻 **IT4001 – IT Fundamentals** | [Open course →](https://github.com/Whitecliffe-Archive/IT4001-IT_Fundamentals-Q1_2025) |
+| 2025 · Q1 | 🗃️ **IT4002 – Information Management** | [Open course →](https://github.com/Whitecliffe-Archive/IT4002-Information_Management-Q1_2025) |
+| 2025 · Q3 | 🛠️ **IT7510 – Technical Support Fundamentals** | [Open course →](https://github.com/Whitecliffe-Archive/IT7510-Technical_Support_Fundamentals-Q3_2025) |
+| 2025 · Q3 | 👨‍💻 **IT7522 – Software Development Fundamentals** | [Open course →](https://github.com/Whitecliffe-Archive/IT7522-Software_Development_Fundamentals-Q3_2025) |
+| 2025 · Q4 | 🏢 **IT5015 – Information Systems** | [Open course →](https://github.com/Whitecliffe-Archive/IT5015-Information_Systems-Q4_2025) |
+| 2025 · Q4 | 🌐 **IT5017 – Web Concepts** | [Open course →](https://github.com/Whitecliffe-Archive/IT5017-Web_Concepts-Q4_2025) |
+| 2026 · S1 | 🤖 **BACT7504 – Introduction to AI** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7504-Introduction_to_AI-S1_2026) |
+| 2026 · S1 | 🔐 **BACT7505 – Networking & Cyber Security** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7505-Networking_and_Cyber_Security-S1_2026) |
+| 2026 · S1 | 🚀 **BACT7507 – Project** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7506-Project-S1_2026) |
+| 2026 · S1 | 🧭 **TS7501 – Finding My Way** | [Open course →](https://github.com/Whitecliffe-Archive/TS7501-Finding_My_Way-S1_2026) |
+| 2026 · S2 | ⌨️ **BACT7601 – Programming II** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7601-Programming_II-S2_2026) |
+| 2026 · S2 | ☁️ **BACT7602 – Cloud Computing** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7602-Cloud_Computing-S2_2026) |
+| 2026 · S2 | 🧮 **BACT7603 – Data Structures** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7603-Data_Structures-S2_2026) |
+| 2026 · S2 | 📈 **TS7601 – Developing My Skills and Attributes** | [Open course →](https://github.com/Whitecliffe-Archive/TS7601-Developing_My_Skills_and_Attributes-S2_2026) |
+| 2027 · S1 | 📊 **BACT7605 – IT Services Management** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7605-IT_Services_Management-S1_2027) |
+| 2027 · S1 | 📋 **BACT7606 – Data Visualisation** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7606-Data_Visualisation-S1_2027) |
+| 2027 · S1 | 🕸️ **BACT7607 – Full Stack Web Development** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7607-Full_Stack_Web_Development-S1_2027) |
+| 2027 · S1 | 🖥️ **BACT7614 – Software Testing & Maintenance** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7614-Software_Testing_and_Maintenance-S1_2027) |
+</details>
 ---
 
 
@@ -95,24 +99,7 @@ Depending on the course and assessment, repositories may contain:
 Whitecliffe Archive is an **independently maintained student archive** and is not an official Whitecliffe institution repository, service, or publication.
 
 Academic materials are preserved for educational, historical, portfolio, and reference purposes. Course materials, assessment instructions, third-party resources, and other intellectual property remain subject to their respective owners and licensing terms.
-<details>
-  <summary><strong>ℹ️ Disclaimer Extra Details</strong></summary>
-  
-### 📌 Archive Status
 
-The archive is being developed progressively as coursework and
-project repositories are organised and published.
-
-Repository availability may vary depending on the completion
-of documentation, preservation, and review.
-
-### 👤 Maintainer
-
-Maintained independently by **Riker Hoch**.
-
-- Portfolio: [rikerhoch.com](https://rikerhoch.com)
-- GitHub: [Riker-Hoch](https://github.com/Riker-Hoch)
-</details>
 ---
 
 <p align="center">
