@@ -20,8 +20,6 @@
   An independent archive of Whitecliffe coursework, academic projects, technical development, and learning experiences.
 </p>
 
----
-
 ## 🗂️ About the Archive
 
 **Whitecliffe Archive** is an independently maintained academic archive dedicated to preserving and organising coursework, assessments, practical projects, and technical documentation created during studies at Whitecliffe.
@@ -41,8 +39,6 @@ The goal is to create a structured, accessible, and lasting record of academic d
 | 💻 **Showcase** | Present practical projects and technical development. |
 | 📝 **Document** | Record requirements, decisions, outcomes, and reflections. |
 | 🔐 **Share responsibly** | Respect academic integrity, privacy, copyright, and ownership. |
-
----
 
 ## 🎓 Academic Coursework
 
@@ -80,7 +76,7 @@ Depending on the course and assessment, repositories may contain:
 | 2025 · Q4 | 🌐 **IT5017 – Web Concepts** | [Open course →](https://github.com/Whitecliffe-Archive/IT5017-Web_Concepts-Q4_2025) |
 | 2026 · S1 | 🤖 **BACT7504 – Introduction to AI** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7504-Introduction_to_AI-S1_2026) |
 | 2026 · S1 | 🔐 **BACT7505 – Networking & Cyber Security** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7505-Networking_and_Cyber_Security-S1_2026) |
-| 2026 · S1 | 🚀 **BACT7507 – Project** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7506-Project-S1_2026) |
+| 2026 · S1 | 🚀 **BACT7507 – Project** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7507-Project-S1_2026) |
 | 2026 · S1 | 🧭 **TS7501 – Finding My Way** | [Open course →](https://github.com/Whitecliffe-Archive/TS7501-Finding_My_Way-S1_2026) |
 | 2026 · S2 | ⌨️ **BACT7601 – Programming II** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7601-Programming_II-S2_2026) |
 | 2026 · S2 | ☁️ **BACT7602 – Cloud Computing** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7602-Cloud_Computing-S2_2026) |
@@ -91,16 +87,12 @@ Depending on the course and assessment, repositories may contain:
 | 2027 · S1 | 🕸️ **BACT7607 – Full Stack Web Development** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7607-Full_Stack_Web_Development-S1_2027) |
 | 2027 · S1 | 🖥️ **BACT7614 – Software Testing & Maintenance** | [Open course →](https://github.com/Whitecliffe-Archive/BACT7614-Software_Testing_and_Maintenance-S1_2027) |
 </details>
----
-
 
 ## ⚖️ Disclaimer
 
 Whitecliffe Archive is an **independently maintained student archive** and is not an official Whitecliffe institution repository, service, or publication.
 
 Academic materials are preserved for educational, historical, portfolio, and reference purposes. Course materials, assessment instructions, third-party resources, and other intellectual property remain subject to their respective owners and licensing terms.
-
----
 
 <p align="center">
   <strong>WHITECLIFFE ARCHIVE</strong><br />
